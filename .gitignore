@@ -1,0 +1,75 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# Virtual Environments
+venv/
+env/
+.venv/
+backend/.venv/
+**/venv/
+**/.venv/
+
+# Environment variables
+.env
+*.env
+
+# =========================
+# Backend / Frameworks
+# =========================
+instance/
+*.sqlite3
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Data / ML artifacts
+# =========================
+data/
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# =========================
+# Large binaries (VERY IMPORTANT for your error)
+# =========================
+*.dll
+*.so
+*.dylib
+
+# Torch / ML heavy installs
+*.pt
+*.pth
+*.onnx
